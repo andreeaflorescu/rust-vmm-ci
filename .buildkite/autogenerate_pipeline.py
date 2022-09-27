@@ -99,7 +99,9 @@ class BuildkiteStep:
             {
                 f"docker#{DOCKER_PLUGIN_VERSION}": {
                     'image': f"rustvmm/dev:{CONTAINER_VERSION}",
-                    'always-pull': True
+                    'always-pull': True,
+                    'propagate-environment': True,
+                    'propagate-uid-gid': True,
                 }
             }
         ]
